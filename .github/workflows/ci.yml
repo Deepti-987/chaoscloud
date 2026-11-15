@@ -55,7 +55,7 @@ jobs:
     name: Deploy to Application EC2
     needs: test-and-publish
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    runs-on: [self-hosted, linux, x64, chaoscloud-deploy]
+    runs-on: self-hosted
 
     steps:
       - name: Configure SSH
